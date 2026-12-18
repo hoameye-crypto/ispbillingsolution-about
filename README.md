@@ -10,3 +10,6 @@
 - **Customer Self-Service Portal:** Subscribers can log in to view invoices, payment history, and pay online.
 - **Operations & Support:** Job orders, support tickets, expense tracking, and live online user monitoring.
 - **Offline-Ready UI:** All CSS, JS, fonts, and images are bundled locally.
+
+## Contact
+For inquiries, email: **hoameye@gmail.com**
